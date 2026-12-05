@@ -1,3 +1,6 @@
+### Live Interactive Power BI & SQL Portfolio
+- **Live Dashboards (No Login Required):** [bi.mdcathub.com](https://bi.mdcathub.com/) — *CloudPulse SaaS (SQL Server 2025 DW, Star Schema, 21 DAX Measures, RLS, Incremental Refresh, On-Premises Gateway) & TradeNova Analytics*
+- **Source SQL & Documentation:** [CloudPulse-SaaS-Enterprise-BI](https://github.com/raakhan101-max/CloudPulse-SaaS-Enterprise-BI)
 # CloudPulse SaaS — Enterprise Revenue, Churn & Finance Analytics
 
 An end-to-end **Enterprise Business Intelligence** solution built on **SQL Server 2025 Enterprise Developer Edition**, **Power BI Desktop**, **DAX**, **Row-Level Security (RLS)**, **Incremental Refresh**, and an **On-Premises Data Gateway (Standard Mode)** with scheduled cloud refresh in the Power BI Service.
